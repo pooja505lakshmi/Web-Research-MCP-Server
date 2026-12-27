@@ -2,13 +2,25 @@
 
 A beginner-friendly MCP server that gives an AI client real public-web research capabilities through the **Model Context Protocol (MCP)**.
 
-## Features
+## ✨ Features
 
-- `search_web` — searches the public web and returns titles, URLs, and snippets.
-- `read_webpage` — extracts readable text from a public webpage.
-- `research_web` — combines search results into a compact, linked research brief.
-- No Groq or paid LLM API key is required.
+This MCP server provides three tools:
 
+1. **search_web** – Searches the internet using the Tavily API and returns relevant results with titles, URLs, and snippets.
+2. **read_webpage** – Reads public webpages and extracts their cleaned text.
+3. **research_web** – Creates a compact research brief using web search results and source links.
+
+The server uses Tavily for web search and supports webpage reading through HTTP requests.
+
+## 🛠️ Technologies Used
+
+- **Python** – Main programming language
+- **Model Context Protocol (MCP)** – Exposes the server tools to AI clients
+- **Tavily API** – Provides web search results
+- **Requests** – Handles HTTP requests
+- **BeautifulSoup4** – Extracts and cleans webpage content
+- **Python-dotenv** – Loads API credentials from environment variables
+  
 ## Project structure
 
 ```text
@@ -18,7 +30,6 @@ Web_Research_MCP_Server/
 ├── .gitignore
 ├── .env.example
 ├── README.md
-├── WALKTHROUGH_SCRIPT.md
 └── screenshots/
 ```
 
