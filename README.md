@@ -105,29 +105,17 @@ Example configuration shape (replace paths with your own):
 ## 📸 Project Screenshots
 
 ### 1. MCP Inspector Connected
-screenshots/01_inspector_connected.png.png
+
 
 ### 2. Available MCP Tools
-screenshots/02_tools_list.png.png
+
 
 ### 3. Search Web Tool
-screenshots/03_search_web_test.png.png
+
 
 ### 4. Read Webpage Tool
-screenshots/04_read_webpage_test.png.png
+
 
 ### 5. Research Web Tool
-screenshots/05_research_web_test.png.png
-01_inspector_connected.png.png
-Add MCP Inspector test screenshots
-31 minutes ago
-02_tools_list.png.png
-Add MCP Inspector test screenshots
-31 minutes ago
-03_search_web_test.png.png
-Add MCP Inspector test screenshots
-31 minutes ago
-04_read_webpage_test.png.png
-Add MCP Inspector test screenshots
-31 minutes ago
-05_research_web_test.png.png
+<img width="1905" height="921" alt="02_tools_list png" src="https://github.com/user-attachments/assets/2e4f5cf8-0acf-4cdf-bd53-3946b3de4354" />
+
