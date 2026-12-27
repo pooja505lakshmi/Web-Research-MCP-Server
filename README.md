@@ -101,46 +101,20 @@ Example configuration shape (replace paths with your own):
 }
 ```
 
-## Safety notes
 
-The webpage reader only accepts HTTP/HTTPS URLs, rejects localhost/private IP destinations, and does not follow redirects. This is a small educational server, not a hardened production crawler. Do not expose it publicly without additional security review.
-
-## Screenshots to capture
-
-Save genuine screenshots in `screenshots/`:
-
-1. `01_inspector_connected.png` — MCP Inspector connected and showing the server.
-2. `02_tools_list.png` — all three tools visible in the Tools panel.
-3. `03_search_web_test.png` — successful `search_web` call and returned results.
-4. `04_read_webpage_test.png` — successful `read_webpage` call and extracted page text.
-5. `05_research_web_test.png` — successful `research_web` call and source links.
-
-Do not create mock screenshots or claim a test passed unless you ran it.
-
-## Walkthrough
-
-See [WALKTHROUGH_SCRIPT.md](WALKTHROUGH_SCRIPT.md) for a short recording script.
-
-## Limitations
-
-Search availability depends on the public search provider and network access. Search results can change. The server returns source material; an AI client can use those results to compose a natural-language answer.
 ## 📸 Project Screenshots
 
 ### 1. MCP Inspector Connected
-![Inspector Connected](screenshots/01_inspector_connected.png)
+screenshots/01_inspector_connected.png.png
 
 ### 2. Available MCP Tools
-![Tools List](screenshots/02_tools_list.png)
+screenshots/02_tools_list.png.png
 
 ### 3. Search Web Tool
-![Search Web Test](screenshots/03_search_web_test.png)
+screenshots/03_search_web_test.png.png
 
 ### 4. Read Webpage Tool
-![Read Webpage Test](screenshots/04_read_webpage_test.png)
+screenshots/04_read_webpage_test.png.png
 
 ### 5. Research Web Tool
-![Research Web Test](screenshots/05_research_web_test.png)
-
-## 🎥 Project Walkthrough
-
-[Watch the project walkthrough](ADD_YOUR_VIDEO_LINK_HERE)
+screenshots/05_research_web_test.png.png
