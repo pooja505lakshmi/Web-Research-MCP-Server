@@ -113,3 +113,23 @@ See [WALKTHROUGH_SCRIPT.md](WALKTHROUGH_SCRIPT.md) for a short recording script.
 ## Limitations
 
 Search availability depends on the public search provider and network access. Search results can change. The server returns source material; an AI client can use those results to compose a natural-language answer.
+## 📸 Project Screenshots
+
+### 1. MCP Inspector Connected
+![Inspector Connected](screenshots/01_inspector_connected.png)
+
+### 2. Available MCP Tools
+![Tools List](screenshots/02_tools_list.png)
+
+### 3. Search Web Tool
+![Search Web Test](screenshots/03_search_web_test.png)
+
+### 4. Read Webpage Tool
+![Read Webpage Test](screenshots/04_read_webpage_test.png)
+
+### 5. Research Web Tool
+![Research Web Test](screenshots/05_research_web_test.png)
+
+## 🎥 Project Walkthrough
+
+[Watch the project walkthrough](ADD_YOUR_VIDEO_LINK_HERE)
