@@ -118,3 +118,16 @@ screenshots/04_read_webpage_test.png.png
 
 ### 5. Research Web Tool
 screenshots/05_research_web_test.png.png
+01_inspector_connected.png.png
+Add MCP Inspector test screenshots
+31 minutes ago
+02_tools_list.png.png
+Add MCP Inspector test screenshots
+31 minutes ago
+03_search_web_test.png.png
+Add MCP Inspector test screenshots
+31 minutes ago
+04_read_webpage_test.png.png
+Add MCP Inspector test screenshots
+31 minutes ago
+05_research_web_test.png.png
