@@ -12,6 +12,15 @@ This MCP server provides three tools:
 
 The server uses Tavily for web search and supports webpage reading through HTTP requests.
 
+## Behaviour and limits
+
+- Queries mentioning MCP or Model Context Protocol search only modelcontextprotocol.io.
+- `search_web` returns up to 8 results.
+- `read_webpage` returns 500 to 12,000 characters, follows redirects and blocks local or private addresses.
+- `research_web` collects search snippets. It does not read full pages or write a summary.
+- Web content is untrusted and may contain prompt injection.
+- The address check does not protect against DNS rebinding.
+
 ## 🛠️ Technologies Used
 
 - **Python** – Main programming language
@@ -47,20 +56,11 @@ py -m venv .venv
 
 ## 2. Run with MCP Inspector
 
-The easiest way to test the server is MCP Inspector:
-
-```powershell
-.\.venv\Scripts\mcp.exe dev server.py
-```
-
-If `mcp.exe` is not found, run:
+Requires Node.js.
 
 ```powershell
 npx -y @modelcontextprotocol/inspector .\.venv\Scripts\python.exe server.py
 ```
-
-Open the Inspector URL printed in the terminal. Connect to the server and open **Tools**.
-
 ## 3. Test the tools
 
 Try these inputs in MCP Inspector:
@@ -105,17 +105,14 @@ Example configuration shape (replace paths with your own):
 ## 📸 Project Screenshots
 
 ### 1. MCP Inspector Connected
-
-
+<img width="1917" height="907" alt="01_inspector_connected png" src="https://github.com/user-attachments/assets/894aa77c-f123-41de-831b-6d7503f1beac" />
 ### 2. Available MCP Tools
-
-
-### 3. Search Web Tool
-
-
-### 4. Read Webpage Tool
-
-
-### 5. Research Web Tool
 <img width="1905" height="921" alt="02_tools_list png" src="https://github.com/user-attachments/assets/2e4f5cf8-0acf-4cdf-bd53-3946b3de4354" />
+### 3. Search Web Tool
+<img width="1916" height="922" alt="03_search_web_test png" src="https://github.com/user-attachments/assets/06f98073-d584-4b5c-add9-a07c401f9bbf" />
+### 4. Read Webpage Tool
+<img width="1917" height="897" alt="04_read_webpage_test png" src="https://github.com/user-attachments/assets/0badf1da-7504-4f80-b752-371c815623bf" />
+### 5. Research Web Tool
+<img width="1906" height="897" alt="05_research_web_test png" src="https://github.com/user-attachments/assets/4afe9569-97d4-45d2-93f1-9a068d94296b" />
+
 
